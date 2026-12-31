@@ -1,49 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title description">
   <title id="title">Nicholas Jordan</title>
-  <desc id="description">Systems engineering, renewable energy and software. From requirements to a tested result. A dark technical drawing with mint signal lines and gold detail.</desc>
+  <desc id="description">Engineer in power systems, systems engineering and software. The line is the output of a grid frequency model: a 748 MW generator trips, frequency falls to 49.78 Hz after 2.1 seconds, then recovers.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#121e26"/>
-      <stop offset="1" stop-color="#192e35"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#91b8ba" stroke-opacity=".075"/>
-    </pattern>
-    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#8ed9c2" stop-opacity=".2"/>
-      <stop offset="1" stop-color="#8ed9c2"/>
-    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121e26"/><stop offset="1" stop-color="#192e35"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#91b8ba" stroke-opacity=".08"/></pattern>
     <clipPath id="bounds"><rect width="1280" height="340" rx="18"/></clipPath>
   </defs>
+  <style>
+    .trace { stroke-dasharray: 1; animation: draw 2.6s ease-out 1; }
+    @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .trace { animation: none; } }
+  </style>
   <g clip-path="url(#bounds)">
-    <rect width="1280" height="340" fill="url(#background)"/>
+    <rect width="1280" height="340" fill="url(#bg)"/>
     <rect x="760" width="520" height="340" fill="url(#grid)"/>
-    <path d="M760 0V340" stroke="#a6cfca" stroke-opacity=".1"/>
+    <path d="M760 0V340" stroke="#a6cfca" stroke-opacity=".12"/>
     <rect x="64" y="51" width="8" height="8" rx="2" fill="#8ed9c2"/>
-    <text x="87" y="63" fill="#a9c0c5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" letter-spacing="2.4">GUINERVE / CANBERRA, AUSTRALIA</text>
+    <text x="87" y="61" fill="#a9c0c5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" letter-spacing="2.4">CANBERRA, AUSTRALIA</text>
     <text x="60" y="145" fill="#f4f1e8" font-family="Georgia, 'Times New Roman', serif" font-size="74" letter-spacing="-2">Nicholas Jordan</text>
-    <text x="64" y="192" fill="#cfdfde" font-family="Arial, Helvetica, sans-serif" font-size="24">Systems engineering · Renewable energy · Software</text>
+    <text x="64" y="194" fill="#cfdfde" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25">Power systems · Systems engineering · Software</text>
     <path d="M64 230H112" stroke="#d7b77b" stroke-width="2"/>
-    <text x="64" y="267" fill="#9fb8bb" font-family="Arial, Helvetica, sans-serif" font-size="21">From requirements to a tested result.</text>
-    <g fill="none">
-      <circle cx="1032" cy="170" r="124" stroke="#a6cfca" stroke-opacity=".13"/>
-      <circle cx="1032" cy="170" r="92" stroke="#a6cfca" stroke-opacity=".09" stroke-dasharray="3 9"/>
-      <path d="M824 170H883L907 146L931 194L955 122L979 218L1003 146L1027 170H1080" stroke="url(#signal)" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M855 93H955L987 61H1126V125H1192" stroke="#8ed9c2" stroke-opacity=".35" stroke-width="1.5"/>
-      <path d="M870 251H937L969 283H1126V215H1192" stroke="#8ed9c2" stroke-opacity=".35" stroke-width="1.5"/>
-      <rect x="1080" y="145" width="50" height="50" rx="6" stroke="#d7b77b" stroke-width="1.5"/>
-      <rect x="1092" y="157" width="26" height="26" rx="2" stroke="#d7b77b" stroke-opacity=".45"/>
-      <path d="M1130 170H1216M1105 145V125M1105 195V215" stroke="#d7b77b" stroke-opacity=".6" stroke-width="1.5"/>
-      <path d="M805 44H821M813 36V52M1220 288H1236M1228 280V296" stroke="#a9c0c5" stroke-opacity=".5"/>
+    <text x="64" y="270" fill="#9fb8bb" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21">I build it, test it, and show where it stops working.</text>
+    <path d="M800 112H1216" stroke="#a9c0c5" stroke-opacity=".35" stroke-dasharray="3 7"/>
+    <path class="trace" pathLength="1" d="M800 112H850L850.0 112.0 851.5 121.2 852.9 130.3 854.4 139.3 855.9 148.0 857.3 156.5 858.8 164.8 860.2 172.7 861.7 180.4 863.2 187.8 864.6 194.8 866.1 201.4 867.6 207.7 869.0 213.5 870.5 219.0 872.0 224.0 873.4 228.6 874.9 232.7 876.4 236.5 877.8 239.7 879.3 242.6 880.7 245.0 882.2 246.9 883.7 248.4 885.1 249.5 886.6 250.2 888.1 250.5 889.5 250.4 891.0 249.8 892.5 249.0 893.9 247.7 895.4 246.1 896.8 244.2 898.3 242.0 899.8 239.5 901.2 236.7 902.7 233.7 904.2 230.4 905.6 226.9 907.1 223.3 908.6 219.4 910.0 215.5 911.5 211.4 913.0 207.1 914.4 202.8 915.9 198.5 917.3 194.1 918.8 189.6 920.3 185.2 921.7 180.7 923.2 176.3 924.7 172.0 926.1 167.7 927.6 163.5 929.1 159.3 930.5 155.3 932.0 151.4 933.4 147.7 934.9 144.1 936.4 140.6 937.8 137.3 939.3 134.2 940.8 131.3 942.2 128.6 943.7 126.0 945.2 123.7 946.6 121.5 948.1 119.6 949.6 117.9 951.0 116.3 952.5 115.0 953.9 113.9 955.4 113.1 956.9 112.4 958.3 111.9 959.8 111.6 961.3 111.5 962.7 111.6 964.2 111.9 965.7 112.3 967.1 112.9 968.6 113.7 970.0 114.6 971.5 115.7 973.0 116.9 974.4 118.3 975.9 119.7 977.4 121.3 978.8 122.9 980.3 124.7 981.8 126.5 983.2 128.4 984.7 130.4 986.2 132.4 987.6 134.4 989.1 136.5 990.5 138.6 992.0 140.7 993.5 142.8 994.9 144.9 996.4 147.0 997.9 149.0 999.3 151.1 1000.8 153.0 1002.3 155.0 1003.7 156.9 1005.2 158.7 1006.6 160.5 1008.1 162.2 1009.6 163.8 1011.0 165.3 1012.5 166.8 1014.0 168.2 1015.4 169.5 1016.9 170.6 1018.4 171.7 1019.8 172.7 1021.3 173.6 1022.8 174.4 1024.2 175.1 1025.7 175.7 1027.1 176.2 1028.6 176.6 1030.1 177.0 1031.5 177.2 1033.0 177.3 1034.5 177.3 1035.9 177.3 1037.4 177.1 1038.9 176.9 1040.3 176.6 1041.8 176.2 1043.2 175.8 1044.7 175.2 1046.2 174.6 1047.6 174.0 1049.1 173.3 1050.6 172.6 1052.0 171.8 1053.5 170.9 1055.0 170.1 1056.4 169.2 1057.9 168.2 1059.4 167.3 1060.8 166.3 1062.3 165.3 1063.7 164.3 1065.2 163.3 1066.7 162.3 1068.1 161.3 1069.6 160.4 1071.1 159.4 1072.5 158.4 1074.0 157.5 1075.5 156.6 1076.9 155.7 1078.4 154.8 1079.8 154.0 1081.3 153.2 1082.8 152.4 1084.2 151.7 1085.7 151.0 1087.2 150.4 1088.6 149.8 1090.1 149.2 1091.6 148.7 1093.0 148.2 1094.5 147.8 1096.0 147.5 1097.4 147.1 1098.9 146.9 1100.3 146.6 1101.8 146.4 1103.3 146.3 1104.7 146.2 1106.2 146.2 1107.7 146.2 1109.1 146.2 1110.6 146.3 1112.1 146.4 1113.5 146.5 1115.0 146.7 1116.4 146.9 1117.9 147.2 1119.4 147.5 1120.8 147.8 1122.3 148.1 1123.8 148.5 1125.2 148.8 1126.7 149.2 1128.2 149.7 1129.6 150.1 1131.1 150.5 1132.6 151.0 1134.0 151.4 1135.5 151.9 1136.9 152.4 1138.4 152.9 1139.9 153.3 1141.3 153.8 1142.8 154.3 1144.3 154.7 1145.7 155.2 1147.2 155.6 1148.7 156.1 1150.1 156.5 1151.6 156.9 1153.0 157.3 1154.5 157.6 1156.0 158.0 1157.4 158.3 1158.9 158.7 1160.4 159.0 1161.8 159.2 1163.3 159.5 1164.8 159.7 1166.2 160.0 1167.7 160.1 1169.2 160.3 1170.6 160.5 1172.1 160.6 1173.5 160.7 1175.0 160.8 1176.5 160.8 1177.9 160.9 1179.4 160.9 1180.9 160.9 1182.3 160.9 1183.8 160.9 1185.3 160.8 1186.7 160.7 1188.2 160.6 1189.6 160.5 1191.1 160.4 1192.6 160.3 1194.0 160.1 1195.5 160.0 1197.0 159.8 1198.4 159.6 1199.9 159.4 1201.4 159.2 1202.8 159.0 1204.3 158.8 1205.8 158.6 1207.2 158.4 1208.7 158.1 1210.1 157.9 1211.6 157.7 1213.1 157.5 1214.5 157.3 1216.0 157.0" fill="none" stroke="#8ed9c2" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="888.2" cy="250.5" r="5" fill="#d7b77b"/>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" fill="#a9c0c5">
+      <text x="1216" y="100" text-anchor="end">50.00 Hz</text>
+      <text x="904.2" y="270.5" fill="#d7b77b">49.78 Hz after 2.1 s</text>
+      <text x="800" y="62">748 MW generator trips</text>
+      <text x="800" y="308" font-size="13" fill="#8fa9ae">Output of my grid model, first 20 s</text>
     </g>
-    <g fill="#8ed9c2">
-      <circle cx="824" cy="170" r="4"/>
-      <circle cx="855" cy="93" r="3"/>
-      <circle cx="870" cy="251" r="3"/>
-      <circle cx="1192" cy="125" r="3"/>
-      <circle cx="1192" cy="215" r="3"/>
-    </g>
-    <circle cx="1216" cy="170" r="4" fill="#d7b77b"/>
     <rect x=".5" y=".5" width="1279" height="339" rx="17.5" fill="none" stroke="#94b3ba" stroke-opacity=".18"/>
   </g>
 </svg>

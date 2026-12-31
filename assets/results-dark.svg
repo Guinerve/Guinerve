@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="1" y="1" width="434" height="124" rx="10" fill="none" stroke="#3D444D"/>
+  <rect x="21" y="23" width="4" height="82" rx="2" fill="#8ED9C2"/>
+  <text x="43" y="53" font-size="33" font-weight="700" fill="#E6EDF3">19</text>
+  <text x="43" y="81" font-size="17" fill="#9198A1">public projects, 10 of them</text>
+  <text x="43" y="103" font-size="17" fill="#9198A1">on power and energy</text>
+  <rect x="445" y="1" width="434" height="124" rx="10" fill="none" stroke="#3D444D"/>
+  <rect x="465" y="23" width="4" height="82" rx="2" fill="#8ED9C2"/>
+  <text x="487" y="53" font-size="33" font-weight="700" fill="#E6EDF3">6 of 6</text>
+  <text x="487" y="81" font-size="17" fill="#9198A1">performance targets met by the</text>
+  <text x="487" y="103" font-size="17" fill="#9198A1">prototype my team drop-tested</text>
+  <rect x="1" y="135" width="434" height="124" rx="10" fill="none" stroke="#3D444D"/>
+  <rect x="21" y="157" width="4" height="82" rx="2" fill="#8ED9C2"/>
+  <text x="43" y="187" font-size="33" font-weight="700" fill="#E6EDF3">5 × 10⁻⁹ pu</text>
+  <text x="43" y="215" font-size="17" fill="#9198A1">largest voltage gap between my power</text>
+  <text x="43" y="237" font-size="17" fill="#9198A1">flow solver and pandapower</text>
+  <rect x="445" y="135" width="434" height="124" rx="10" fill="none" stroke="#3D444D"/>
+  <rect x="465" y="157" width="4" height="82" rx="2" fill="#8ED9C2"/>
+  <text x="487" y="187" font-size="33" font-weight="700" fill="#E6EDF3">0 of 6,598</text>
+  <text x="487" y="215" font-size="17" fill="#9198A1">false matches when dating audio</text>
+  <text x="487" y="237" font-size="17" fill="#9198A1">from the hum of the grid</text>
+</svg>
