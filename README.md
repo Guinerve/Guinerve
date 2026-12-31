@@ -114,11 +114,9 @@ Bachelor of Science, Computer Science major and Physics minor
 
 ## What I work with
 
-| | |
-| :--- | :--- |
-| **Engineering** | Requirements and verification, trade studies, test plans, power flow, protection coordination, CAD, KiCad, 3D printing |
-| **Software** | Python, TypeScript, React, FastAPI, SQL, Docker, GitHub Actions |
-| **Data and AI** | Optimisation, scikit-learn, model evaluation, retrieval, local language models, MCP servers |
+**Engineering:** Requirements and verification, trade studies, test plans, power flow, protection coordination, CAD, KiCad, 3D printing<br>
+**Software:** Python, TypeScript, React, FastAPI, SQL, Docker, GitHub Actions<br>
+**Data and AI:** Optimisation, scikit-learn, model evaluation, retrieval, local language models, MCP servers
 
 ## Get in touch
 
