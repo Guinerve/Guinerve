@@ -81,7 +81,7 @@ def header():
 
 
 RESULTS = [
-    ("19", "public projects, 10 of them", "on power and energy"),
+    ("18", "public projects, 10 of them", "on power and energy"),
     ("6 of 6", "performance targets met by the", "prototype my team drop-tested"),
     ("5 × 10⁻⁹ pu", "largest voltage gap between my power", "flow solver and pandapower"),
     ("0 of 6,598", "false matches when dating audio", "from the hum of the grid"),

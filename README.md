@@ -16,7 +16,7 @@ In my own time I build tools that answer engineering questions. Is a microgrid s
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
-  <img src="assets/results-light.svg" alt="19 public projects, 10 of them on power and energy. 6 of 6 performance targets met by the prototype my team drop-tested. 5 × 10⁻⁹ pu: largest voltage gap between my power flow solver and pandapower. 0 of 6,598 false matches when dating audio from the hum of the grid." width="100%">
+  <img src="assets/results-light.svg" alt="18 public projects, 10 of them on power and energy. 6 of 6 performance targets met by the prototype my team drop-tested. 5 × 10⁻⁹ pu: largest voltage gap between my power flow solver and pandapower. 0 of 6,598 false matches when dating audio from the hum of the grid." width="100%">
 </picture>
 
 ## Start here
@@ -26,7 +26,7 @@ In my own time I build tools that answer engineering questions. Is a microgrid s
 <td width="50%" valign="top">
 <a href="https://github.com/Guinerve/protected-dispatch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-mode-timeline-dark.svg"><img src="assets/hero-mode-timeline-light.svg" alt="Timeline of 96 hours. With all modes allowed, the dispatcher spends 24 hours in a battery-only mode that fails its protection check. With verified modes only, it spends none." width="100%"></picture></a>
 
-**[Is a silent microgrid still protected?](https://github.com/Guinerve/protected-dispatch)**
+**[Is a silent microgrid still protected?](https://github.com/Guinerve/protected-dispatch)** · **[Try to black it out](https://guinerve.github.io/)**
 
 Four linked tools go from a drawing to a protection check to a dispatch schedule. On a synthetic site, the unrestricted scheduler spent 24 of 96 hours in a mode that fails its protection check. In the model, a change to the breaker settings removed the conflict.
 
@@ -81,12 +81,11 @@ Each one has tests and a README that states its limits.
 | **[carbon-aware-au](https://github.com/Guinerve/carbon-aware-au)** | Holds a job until the local grid is cleaner. A replay showed that a fixed threshold is the wrong policy. |
 
 <details>
-<summary><strong>Data, AI and everyday tools</strong> (9 projects)</summary>
+<summary><strong>Data, AI and everyday tools</strong> (8 projects)</summary>
 <br>
 
 | Project | What it does |
 | :--- | :--- |
-| **[Calibration Atlas](https://github.com/Guinerve/calibration-atlas)** | Tests how well 11,881 prediction market prices forecast real events. **[Live](https://guinerve.github.io/calibration-atlas/)** |
 | **[Hansard, by meaning](https://github.com/Guinerve/hansard-semantic)** | Searches parliamentary energy debates by meaning, inside the browser. **[Live](https://guinerve.github.io/demos/hansard-semantic/)** |
 | **[ember](https://github.com/Guinerve/ember)** | Bushfire spread on real terrain west of Canberra. **[Live](https://guinerve.github.io/demos/ember/)** |
 | **[leakguard](https://github.com/Guinerve/leakguard)** | A linter that finds lines where test data can leak into a model. |
